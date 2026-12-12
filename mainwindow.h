@@ -22,6 +22,7 @@ private:
     GLWidget *m_glWidget = nullptr;
     QLabel   *m_fpsLabel = nullptr;
     QLabel   *m_infoLabel = nullptr;
+    class QButtonGroup *m_cameraButtonGroup = nullptr;
 };
 
 #endif
